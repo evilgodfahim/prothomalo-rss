@@ -5,8 +5,22 @@
     <link>https://prothomalo.com/opinion</link>
     <description>Opinion articles from Prothom Alo English</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:20:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:09:28 GMT</lastBuildDate>
     <atom:link href="https://prothomalo.com/opinion" rel="self" type="application/rss+xml" />
+    <item>
+      <title>জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে</title>
+      <link>https://www.prothomalo.com/opinion/column/lfelmk22tr</link>
+      <guid isPermaLink="false">https://prothomalo.com/story/603ad7e7-208a-4b5e-9588-130a72e52114</guid>
+      <description>নিশ্চিতভাবেই বলা যায়, জলবায়ু পরিবর্তনের প্রভাব মোকাবিলায় তরুণ নেতৃত্বাধীন সংগঠনগুলো গুরুত্বপূর্ণ ভূমিকা পালন করার সক্ষমতা রাখে।</description>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 GMT</pubDate>
+      <category domain="https://www.prothomalo.com/opinion/column">কলাম</category>
+      <category>পরিবেশ</category>
+      <category>বৃক্ষরোপন</category>
+      <category>জলবায়ু পরিবর্তন</category>
+      <media:content url="https://media.prothomalo.com/prothomalo-bangla/2026-12-21/o1pteix5/Copy-of-DSC01178.JPG?w=600&amp;auto=format" medium="image">
+        <media:title>জলবায়ু সংকট মোকাবিলায় তরুণ নেতৃত্ব: শ্বেতপত্র ছাপিয়ে সরেজমিনে</media:title>
+      </media:content>
+    </item>
     <item>
       <title>ইসরায়েলের ভাবমূর্তি ফেরাতে পশ্চিমাদের নতুন ছক</title>
       <link>https://www.prothomalo.com/opinion/column/2vc29uk5cd</link>
@@ -7454,20 +7468,6 @@
       <category>সম্পাদকীয়</category>
       <media:content url="https://media.prothomalo.com/prothomalo-bangla/2020-10/1d63e6da-a8a2-4b30-a01c-0443c6229cd7/editorial_3.png?w=600&amp;auto=format" medium="image">
         <media:title>দায়ী ব্যক্তিদের শাস্তি নিশ্চিত করুন</media:title>
-      </media:content>
-    </item>
-    <item>
-      <title>একজন শিক্ষক নিয়ে এ কেমন নার্সিং শিক্ষা!</title>
-      <link>https://www.prothomalo.com/opinion/editorial/ybu8vdvfxe</link>
-      <guid isPermaLink="false">https://prothomalo.com/story/d63616e0-1ce8-4a2a-95ed-3939f893c63f</guid>
-      <description>চার শিক্ষাবর্ষের ২০০ জন শিক্ষার্থীকে পাঠদান করছেন অন্য প্রতিষ্ঠান থেকে সংযুক্তিতে আসামাত্র একজন প্রশিক্ষক! শুনতে অবিশ্বাস্য মনে হলেও এটিই এখন করুণ বাস্তবতা নার্সিং কলেজটির।</description>
-      <pubDate>Fri, 30 Oct 2026 02:20:18 GMT</pubDate>
-      <dc:creator>সম্পাদকীয়</dc:creator>
-      <category domain="https://www.prothomalo.com/opinion/editorial">সম্পাদকীয়</category>
-      <category>শিক্ষক</category>
-      <category>সম্পাদকীয়</category>
-      <media:content url="https://media.prothomalo.com/prothomalo-bangla/2020-10/1029114c-37fd-4c36-a816-595983984828/editorial_5.png?w=600&amp;auto=format" medium="image">
-        <media:title>একজন শিক্ষক নিয়ে এ কেমন নার্সিং শিক্ষা!</media:title>
       </media:content>
     </item>
   </channel>
